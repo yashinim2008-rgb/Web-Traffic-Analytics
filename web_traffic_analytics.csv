@@ -1,0 +1,11 @@
+User_ID,Page_Visited,Session_Duration,Page_Views,Device,Bounce
+101,Home,120,3,Mobile,No
+102,Products,180,5,Desktop,No
+103,Home,90,2,Mobile,Yes
+104,About,150,4,Desktop,No
+105,Products,240,6,Mobile,No
+106,Contact,60,1,Mobile,Yes
+107,Home,200,4,Desktop,No
+108,Products,300,7,Desktop,No
+109,About,100,2,Mobile,Yes
+110,Contact,80,2,Desktop,Yes
